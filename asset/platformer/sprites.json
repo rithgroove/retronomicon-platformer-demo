@@ -1,0 +1,36 @@
+{
+    "hero": {
+        "image": "hero.png", "frameWidth": 64, "frameHeight": 64, "footX": 32, "footY": 60,
+        "clips": {
+            "idle": {"row": 0, "frames": 4, "frameSeconds": 0.2},
+            "run":  {"row": 1, "frames": 6, "frameSeconds": 0.08},
+            "jump": {"row": 2, "frames": 1, "frameSeconds": 1},
+            "fall": {"row": 3, "frames": 1, "frameSeconds": 1}
+        }
+    },
+    "enemy": {
+        "image": "enemy.png", "frameWidth": 32, "frameHeight": 32, "footX": 16, "footY": 32,
+        "clips": {"walk": {"row": 0, "frames": 4, "frameSeconds": 0.15}}
+    },
+    "coin": {
+        "image": "coin.png", "frameWidth": 32, "frameHeight": 32, "footX": 16, "footY": 16,
+        "clips": {"spin": {"row": 0, "frames": 6, "frameSeconds": 0.1}}
+    },
+    "checkpoint": {
+        "image": "checkpoint.png", "frameWidth": 32, "frameHeight": 64, "footX": 16, "footY": 64,
+        "clips": {
+            "idle":   {"row": 0, "frames": 1, "frameSeconds": 1},
+            "active": {"row": 1, "frames": 2, "frameSeconds": 0.25}
+        }
+    },
+    "exit": {
+        "image": "exit.png", "frameWidth": 64, "frameHeight": 64, "footX": 32, "footY": 64,
+        "clips": {"idle": {"row": 0, "frames": 1, "frameSeconds": 1}}
+    },
+    "tiles": {"image": "tiles.png", "solidTop": 0, "solid": 1, "oneWay": 2, "hazard": 3},
+    "backgrounds": [
+        {"image": "sky.png", "scroll": 0},
+        {"image": "skyline.png", "scroll": 0.5}
+    ],
+    "panel": {"image": "panel.png", "border": 16}
+}

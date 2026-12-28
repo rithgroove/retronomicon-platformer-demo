@@ -16,7 +16,7 @@ constexpr int height = 480;
 constexpr int fontSize = 20;
 
 /**
- * Bind the keys and start the test course. Leaving it stops the engine.
+ * Bind the keys and show the title screen. Its last item stops the engine.
  *
  * @param root Folder that contains asset/ and level/.
  *

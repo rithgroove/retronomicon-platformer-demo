@@ -70,14 +70,14 @@ int main(int argc, char** argv) try {
     // The window comes first, so that it outlives everything that uses it.
 #ifdef DEMO_SDL
     SDL_SetMainReady();
-    sdl::graphics::SDLWindow window("Platformer demo", windowWidth, windowHeight);
+    sdl::graphics::SDLWindow window("Miho: Rooftop Run", windowWidth, windowHeight);
     auto renderer = std::make_shared<sdl::graphics::renderer::SDLRenderer>(
         window.getSDLWindow(), window.getSDLRenderer(), windowWidth, windowHeight);
     sdl::manager::SDLTextureManager factory(window.getSDLRenderer());
     auto input = std::make_shared<sdl::input::SDLRawInput>(window.getSDLWindow());
     auto font = std::make_shared<sdl::asset::SDLFontAsset>(fontPath, platformer_demo::fontSize);
 #else
-    opengl::graphics::OpenGLWindow window("Platformer demo", windowWidth, windowHeight);
+    opengl::graphics::OpenGLWindow window("Miho: Rooftop Run", windowWidth, windowHeight);
     auto renderer = std::make_shared<opengl::graphics::renderer::OpenGLRenderer>(
         window.getGLFWwindow(), windowWidth, windowHeight);
     opengl::manager::OpenGLTextureManager factory;

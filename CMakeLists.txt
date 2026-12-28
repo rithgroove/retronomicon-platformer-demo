@@ -5,13 +5,16 @@ project(retronomicon-platformer-demo LANGUAGES CXX)
 set(DEMO_ROOT "${CMAKE_CURRENT_SOURCE_DIR}")
 
 # The game itself needs no driver, so its tests run in every build.
-add_library(platformer-demo-game STATIC game.cpp)
+add_library(platformer-demo-game STATIC game.cpp title_scene.cpp)
 target_include_directories(platformer-demo-game PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
 target_link_libraries(platformer-demo-game PUBLIC retronomicon-platformer)
 
 if(TARGET Catch2::Catch2WithMain)
     add_executable(platformer-demo-tests test_game.cpp)
     target_link_libraries(platformer-demo-tests PRIVATE platformer-demo-game Catch2::Catch2WithMain)
+    # The stand-ins for a window, keys and sound belong to the module's tests.
+    get_target_property(PLATFORMER_SOURCE retronomicon-platformer SOURCE_DIR)
+    target_include_directories(platformer-demo-tests PRIVATE ${PLATFORMER_SOURCE}/tests)
     target_compile_definitions(platformer-demo-tests PRIVATE DEMO_ROOT="${DEMO_ROOT}")
     retronomicon_register_tests(platformer-demo-tests)
 endif()

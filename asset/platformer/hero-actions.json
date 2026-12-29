@@ -1,0 +1,58 @@
+{
+    "ticksPerSecond": 60,
+    "facing": "right",
+    "hero": {
+        "frameWidth": 64, "frameHeight": 64, "footX": 32, "footY": 60,
+        "wallSlide": {
+            "image": "hero-wall-slide.png", "row": 0, "gloveAwayRow": 1, "frames": 8,
+            "ticks": [2, 2, 4, 4, 4, 4, 2, 2],
+            "sustainFrames": [2, 3, 4, 5], "releaseFrame": 6, "wallOffsetX": 10,
+            "facesAway": true
+        },
+        "wallRocketPunch": {"image": "hero-wall-rocket-punch.png"},
+        "airDash": {
+            "image": "hero-air-dash.png", "row": 0, "gloveAwayRow": 1, "frames": 8,
+            "ticks": [2, 2, 2, 2, 2, 2, 3, 3],
+            "sustainFrames": [2, 3, 4, 5], "releaseFrame": 6
+        },
+        "dash": {
+            "image": "hero-dash.png", "row": 0, "gloveAwayRow": 1, "frames": 8,
+            "ticks": [2, 2, 2, 2, 2, 2, 3, 3],
+            "sustainFrames": [2, 3, 4, 5], "brakeFrame": 6
+        },
+        "doubleJump": {
+            "image": "hero-double-jump.png", "row": 0, "frames": 8,
+            "ticks": [2, 2, 2, 3, 3, 3, 3, 3], "boostFrame": 2
+        },
+        "punch": {
+            "image": "hero-punch.png", "row": 0, "frames": 6,
+            "ticks": [3, 2, 2, 3, 2, 4], "contactFrames": [3, 4]
+        },
+        "rocketPunch": {
+            "image": "hero-rocket-punch.png", "columns": 6, "frames": 12,
+            "ticks": [3, 4, 5, 2, 2, 3, 3, 4, 4, 3, 4, 4],
+            "launchFrame": 5, "launchOffset": [25, -30],
+            "waitingFrames": [7, 8], "catchReadyFrame": 8,
+            "catchOffset": [24, -30], "attachedFrame": 9
+        },
+        "gloveAway": {
+            "image": "hero-glove-away.png",
+            "clips": {
+                "idle": {"row": 0, "frames": 4, "frameSeconds": 0.2},
+                "run": {"row": 1, "frames": 6, "frameSeconds": 0.08},
+                "jump": {"row": 2, "frames": 1, "frameSeconds": 1},
+                "fall": {"row": 3, "frames": 1, "frameSeconds": 1},
+                "doubleJump": {"row": 4, "frames": 8, "ticks": [2, 2, 2, 3, 3, 3, 3, 3]}
+            }
+        }
+    },
+    "projectile": {
+        "image": "rocket-fist.png", "frameWidth": 32, "frameHeight": 32,
+        "pivotX": 16, "pivotY": 16,
+        "clips": {
+            "outbound": {"row": 0, "frames": 4, "ticksPerFrame": 2},
+            "brake": {"row": 1, "frames": 4, "ticksPerFrame": 2},
+            "return": {"row": 2, "frames": 4, "ticksPerFrame": 2}
+        }
+    }
+}

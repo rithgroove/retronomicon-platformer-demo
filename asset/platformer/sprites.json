@@ -3,7 +3,7 @@
         "image": "hero.png", "frameWidth": 64, "frameHeight": 64, "footX": 32, "footY": 60,
         "clips": {
             "idle": {"row": 0, "frames": 4, "frameSeconds": 0.2},
-            "run":  {"row": 1, "frames": 6, "frameSeconds": 0.08},
+            "run":  {"row": 1, "frames": 6, "frameSeconds": 0.065},
             "jump": {"row": 2, "frames": 1, "frameSeconds": 1},
             "fall": {"row": 3, "frames": 1, "frameSeconds": 1}
         }
@@ -32,5 +32,6 @@
         {"image": "sky.png", "scroll": 0},
         {"image": "skyline.png", "scroll": 0.5}
     ],
+    "actions": "hero-actions.json",
     "panel": {"image": "panel.png", "border": 16}
 }

@@ -30,7 +30,8 @@ struct LevelSearch {
     std::set<int> checkpoints;
     int finish = -1; ///< The first place that completes the level, or -1.
 
-    explicit LevelSearch(const retronomicon::platformer::Level& level) {
+    LevelSearch(const retronomicon::platformer::Level& level,
+                const retronomicon::platformer::MovementSettings& settings) {
         // The earliest place comes first, so the first finish is the fastest one known.
         using Entry = std::pair<float, int>;
         std::priority_queue<Entry, std::vector<Entry>, std::greater<Entry>> open;
@@ -49,7 +50,7 @@ struct LevelSearch {
             }
             if (from >= 0) places[from].next.push_back(found->second);
         };
-        visit(std::make_shared<World>(level), -1, {});
+        visit(std::make_shared<World>(level, settings), -1, {});
         while (!open.empty()) {
             const int current = open.top().second;
             open.pop();

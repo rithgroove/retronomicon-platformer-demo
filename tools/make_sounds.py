@@ -55,6 +55,12 @@ def save(name, samples):
 
 C5, E5, G5, C6, E6, G6 = 523.3, 659.3, 784.0, 1046.5, 1318.5, 1568.0
 save("jump.ogg", tone(260, 620, 0.16, volume=0.22))
+save("boost.ogg", tone(380, 900, 0.18, volume=0.22, noise=0.25))
+save("dash.ogg", tone(900, 260, 0.2, volume=0.24, noise=0.6, seed=2))
+save("kick.ogg", tone(240, 680, 0.13, volume=0.28, noise=0.35, seed=5))
+save("punch.ogg", tone(300, 110, 0.09, volume=0.34, noise=0.45, seed=3))
+save("rocket.ogg", tone(180, 760, 0.3, volume=0.3, noise=0.4, seed=4))
+save("catch.ogg", notes([660, 990], 0.04, last=0.1, volume=0.2))
 save("coin.ogg", notes([988, 1319], 0.07, last=0.22, volume=0.2))
 save("stomp.ogg", tone(420, 90, 0.18, volume=0.4, noise=0.5))
 save("checkpoint.ogg", notes([G5, C6, E6], 0.09, last=0.3, volume=0.24))

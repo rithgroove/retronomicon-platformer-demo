@@ -105,7 +105,9 @@ int main(int argc, char** argv) try {
 #endif
 #endif
 
-    platformer_demo::setup(engine, textures, font, root);
+    // Next to the program, in a build as well.
+    const auto controls = std::filesystem::absolute(argv[0]).parent_path() / "controls.json";
+    platformer_demo::setup(engine, textures, font, root, controls.string());
     engine->run();
     return 0;
 } catch (const std::exception& error) {

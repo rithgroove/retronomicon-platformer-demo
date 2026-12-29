@@ -5,7 +5,7 @@ project(retronomicon-platformer-demo LANGUAGES CXX)
 set(DEMO_ROOT "${CMAKE_CURRENT_SOURCE_DIR}")
 
 # The game itself needs no driver, so its tests run in every build.
-add_library(platformer-demo-game STATIC game.cpp title_scene.cpp)
+add_library(platformer-demo-game STATIC controls_scene.cpp game.cpp title_scene.cpp)
 target_include_directories(platformer-demo-game PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
 target_link_libraries(platformer-demo-game PUBLIC retronomicon-platformer)
 
